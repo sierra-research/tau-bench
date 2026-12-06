@@ -31,6 +31,12 @@ def to_hashable(item: ToHashable) -> Hashable:
         return tuple(to_hashable(element) for element in item)
     elif isinstance(item, set):
         return tuple(sorted(to_hashable(element) for element in item))
+    elif isinstance(item, float) and item.is_integer():
+        # Tool arguments arrive as JSON, so the same database value can be
+        # written as 250 or as 250.0. consistent_hash hashes str(value),
+        # which would give the two spellings different hashes and score a
+        # correct action 0. Normalise integral floats to int.
+        return int(item)
     else:
         return item
 
