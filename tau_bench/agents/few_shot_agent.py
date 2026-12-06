@@ -27,11 +27,11 @@ class FewShotToolCallingAgent(Agent):
         self.provider = provider
         if len(few_shot_displays) == 0:
             raise ValueError("Few shot displays are empty")
-        elif len(few_shot_displays) < num_few_shots:
-            raise ValueError(f"Few shot displays are less than num_few_shots requested: {len(few_shot_displays)} < {num_few_shots}")
         self.few_shot_displays = few_shot_displays
         self.temperature = temperature
-        self.num_few_shots = num_few_shots
+        # A displays file with fewer entries than num_few_shots is usable:
+        # sample everything it has instead of failing the run.
+        self.num_few_shots = min(num_few_shots, len(few_shot_displays))
     def solve(
         self, env: Env, task_index: Optional[int] = None, max_num_steps: int = 30
     ) -> SolveResult:
