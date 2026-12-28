@@ -14,6 +14,7 @@ We propose $\tau$-bench, a benchmark emulating dynamic conversations between a u
 
 | Strategy       | Pass^1 | Pass^2 | Pass^3 | Pass^4 |
 | -------------- | ------ | ------ | ------ | ------ |
+| [DataAgent Rust Engine (gemini-4-neon)](https://github.com/zhj-buffer/dataagent-official-benchmarks) | **0.620** (31/50) | - | - | - |
 | [TC (claude-3-5-sonnet-20241022)](https://www.anthropic.com/news/3-5-models-and-computer-use)      | **0.460**     | **0.326**     | **0.263**     | **0.225**     |
 | [TC (gpt-4o)](https://platform.openai.com/docs/guides/function-calling)     | 0.420     | 0.273     | 0.220     | 0.200     |
 | [TC (claude-3-5-sonnet-20240620)](https://docs.anthropic.com/en/docs/build-with-claude/tool-use)      | 0.360     | 0.224     | 0.169     | 0.139     |
@@ -26,6 +27,7 @@ We propose $\tau$-bench, a benchmark emulating dynamic conversations between a u
 
 | Strategy       | Pass^1 | Pass^2 | Pass^3 | Pass^4 |
 | -------------- | ------ | ------ | ------ | ------ |
+| [DataAgent Rust Engine (gemini-4-neon)](https://github.com/zhj-buffer/dataagent-official-benchmarks) | **0.887** (102/115) | - | - | - |
 | [TC (claude-3-5-sonnet-20241022)](https://www.anthropic.com/news/3-5-models-and-computer-use)      | **0.692**     | **0.576**     | **0.509**     | **0.462**     |
 | [TC (gpt-4o)](https://platform.openai.com/docs/guides/function-calling)     | 0.604     | 0.491     | 0.430     | 0.383     |
 | [TC (claude-3-5-sonnet-20240620)](https://docs.anthropic.com/en/docs/build-with-claude/tool-use)      | 0.626     | 0.506     | 0.435     | 0.387     |
