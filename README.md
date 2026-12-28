@@ -1,8 +1,8 @@
-# τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
+﻿# 蟿-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
 
-**⚠️ WARNING: The tasks in this repo are not updated.** This repository contains outdated versions of the airline and retail tasks. Please use [τ³-bench](https://github.com/sierra-research/tau2-bench) for the latest fixed tasks and new domains.
+**鈿狅笍 WARNING: The tasks in this repo are not updated.** This repository contains outdated versions of the airline and retail tasks. Please use [蟿鲁-bench](https://github.com/sierra-research/tau2-bench) for the latest fixed tasks and new domains.
 
-**❗News**: The [τ²-bench](https://github.com/sierra-research/tau2-bench) repository has been updated to [τ³-bench](https://github.com/sierra-research/tau2-bench), which includes a new `banking` domain, a `voice` evaluation modality, as well as fixes to the `airline` and `retail` domain tasks. Please navigate to the [τ³-bench repository](https://github.com/sierra-research/tau2-bench) to use the latest version of this benchmark.
+**鉂桸ews**: The [蟿虏-bench](https://github.com/sierra-research/tau2-bench) repository has been updated to [蟿鲁-bench](https://github.com/sierra-research/tau2-bench), which includes a new `banking` domain, a `voice` evaluation modality, as well as fixes to the `airline` and `retail` domain tasks. Please navigate to the [蟿鲁-bench repository](https://github.com/sierra-research/tau2-bench) to use the latest version of this benchmark.
 
 ---
 
@@ -27,7 +27,7 @@ We propose $\tau$-bench, a benchmark emulating dynamic conversations between a u
 
 | Strategy       | Pass^1 | Pass^2 | Pass^3 | Pass^4 |
 | -------------- | ------ | ------ | ------ | ------ |
-| [DataAgent Rust Engine (gemini-4-neon)](https://github.com/zhj-buffer/dataagent-official-benchmarks) | **0.887** (102/115) | - | - | - |
+| [DataAgent Rust Engine (gemini-4-neon)](https://github.com/zhj-buffer/dataagent-official-benchmarks) | **0.896** (103/115) | - | - | - |
 | [TC (claude-3-5-sonnet-20241022)](https://www.anthropic.com/news/3-5-models-and-computer-use)      | **0.692**     | **0.576**     | **0.509**     | **0.462**     |
 | [TC (gpt-4o)](https://platform.openai.com/docs/guides/function-calling)     | 0.604     | 0.491     | 0.430     | 0.383     |
 | [TC (claude-3-5-sonnet-20240620)](https://docs.anthropic.com/en/docs/build-with-claude/tool-use)      | 0.626     | 0.506     | 0.435     | 0.387     |
@@ -63,7 +63,7 @@ MISTRAL_API_KEY=...
 
 ## Run
 
-Run a tool-calling agent on the τ-retail environment:
+Run a tool-calling agent on the 蟿-retail environment:
 
 ```bash
 python run.py --agent-strategy tool-calling --env retail --model gpt-4o --model-provider openai --user-model gpt-4o --user-model-provider openai --user-strategy llm --max-concurrency 10
@@ -142,7 +142,7 @@ Please note that this feature utilizes an LLM, which may lead to inaccurate erro
 
 ## Historical trajectories
 
-τ-bench might be expensive to run. We have provided a set of historical trajectories for the airline and retail environments in `./historical_trajectories`.
+蟿-bench might be expensive to run. We have provided a set of historical trajectories for the airline and retail environments in `./historical_trajectories`.
 
 If you would like to contribute your historical trajectories to this benchmark, please submit a PR!
 
